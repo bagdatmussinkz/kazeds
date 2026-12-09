@@ -4,8 +4,4 @@
 
 Готовим вход по токену eGov: пользователь подтверждает доступ в eGov Mobile, а сайт получает его данные из «Цифровых документов», без сканирования QR. Мы планируем подать заявку на подключение и, как и всё остальное, откроем эту возможность всем бесплатно.
 
-Хотите одними из первых? Напишите боту [@kazedsbot](https://t.me/kazedsbot) в Telegram или в [Issues](https://github.com/bagdatmussinkz/kazeds-docs/issues), какие документы и сценарии вам нужны.
-
-## KazEDS Bridge — скоро
-
-Скрипт NCALayer.js для сайтов, которые требуют NCALayer: см. [ncalayer.md](ncalayer.md).
+Хотите одними из первых? Напишите боту [@kazedsbot](https://t.me/kazedsbot) в Telegram или в [Issues](https://github.com/bagdatmussinkz/kazeds/issues), какие документы и сценарии вам нужны.

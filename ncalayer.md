@@ -2,15 +2,13 @@
 
 ## Если вы пользователь
 
-1. Установите [расширение KazEDS для Chrome](https://chromewebstore.google.com/detail/kazeds/hjhbchemnnfpkcjoekapillcpfcncmli) (или [скачайте .zip](https://sign.aitu.uz/ext/eds_v2.0.23.zip)).
+1. Установите [расширение KazEDS для Chrome](https://chromewebstore.google.com/detail/kazeds/hjhbchemnnfpkcjoekapillcpfcncmli) (или [скачайте .zip](https://sign.mussin.kz/ext/eds_v2.0.23.zip)).
 2. Нажмите «Подписать» на сайте, как обычно. Вместо NCALayer появится QR.
 3. Отсканируйте QR в eGov Mobile и подтвердите. Подпись вернётся на сайт.
 
 Сайт ничего не заметит: расширение отвечает на тот же протокол, что и NCALayer.
 
 ## Если вы сотрудник компании, чей сайт требует NCALayer — NCALayer.js (KazEDS Bridge)
-
-> **Статус: скоро.** Скрипт готов и выйдет вместе с ближайшим релизом. Адрес ниже не изменится.
 
 Добавьте **первой строкой в `<head>`** страниц, где есть подпись:
 

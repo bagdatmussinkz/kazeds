@@ -59,7 +59,9 @@ KazEDS — бесплатный релей, через который любой
 
 ## Есть пожелание или нашли ошибку?
 
-Пишите в [Issues](https://github.com/bagdatmussinkz/kazeds-docs/issues) — какие сценарии, документы или языки вам нужны. Мы читаем всё.
+Пишите в [Issues](https://github.com/bagdatmussinkz/kazeds-docs/issues) или боту [@kazedsbot](https://t.me/kazedsbot) в Telegram — какие сценарии, документы или языки вам нужны. Мы читаем всё.
+
+Если KazEDS вам полезен, поставьте репозиторию звезду ⭐ — так о нём узнает больше людей.
 
 ---
 

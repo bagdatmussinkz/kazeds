@@ -8,4 +8,4 @@
 
 ## KazEDS Bridge — скоро
 
-Скрипт для сайтов, которые требуют NCALayer: см. [ncalayer.md](ncalayer.md).
+Скрипт NCALayer.js для сайтов, которые требуют NCALayer: см. [ncalayer.md](ncalayer.md).

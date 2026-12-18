@@ -1,0 +1,53 @@
+name: "🐞 Баг / Bug"
+description: Что-то в KazEDS работает не так, как описано в документации
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Спасибо, что сообщаете! Чем точнее шаги, тем быстрее починим.
+        **Не прикладывайте ИИН, ФИО, подписанные документы, ключи .p12 и пароли.** Issues публичные.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Где проблема
+      options:
+        - Вход через eGov QR (SSO)
+        - Подпись документов через eGov QR
+        - Chrome-расширение
+        - NCALayer.js / KazEDS Bridge на сайте
+        - Приложение KazEDS (своя ЭЦП .p12)
+        - Сайт sign.mussin.kz / документация
+        - Другое
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Что делали
+      description: Шаги, запрос к API (без персональных данных), промпт для ИИ-агента, если подключали через него.
+      placeholder: |
+        1. POST /relay/v1/egov/sessions с signMethod=XML
+        2. Отсканировал QR в eGov Mobile
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Что ожидали
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Что произошло
+      description: Статус сессии, HTTP-код, текст ошибки, session_id (он безопасен и помогает найти запрос в логах).
+      render: text
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Окружение
+      placeholder: "Chrome 131, macOS; eGov Mobile 5.x, Android 14; стек бэкенда"

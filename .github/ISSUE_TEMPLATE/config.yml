@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 📚 Документация и промпты для ИИ-агента
+    url: https://github.com/bagdatmussinkz/kazeds#документация
+    about: Как подключить вход и подпись через eGov QR
+  - name: 💬 Telegram @kazedsbot
+    url: https://t.me/kazedsbot
+    about: Если нет аккаунта на GitHub или вопрос не для публичного обсуждения

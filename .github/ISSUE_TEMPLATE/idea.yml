@@ -1,0 +1,29 @@
+name: "💡 Идея или отзыв / Idea or feedback"
+description: Чего не хватает, что неудобно, какой сценарий, документ или язык нужен
+labels: [idea]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Отзывы читаем все. Расскажите, что строите: так проще понять, что делать дальше.
+  - type: textarea
+    id: want
+    attributes:
+      label: Что хотите сделать
+      description: Вход, подпись, проверка подписи, NCALayer, «Цифровые документы», SDK для вашего языка…
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Где
+      placeholder: "ваш сайт или сервис, стек (Next.js, Django, Laravel, 1С…)"
+  - type: textarea
+    id: missing
+    attributes:
+      label: Чего не хватает сейчас или что неудобно
+  - type: textarea
+    id: feedback
+    attributes:
+      label: Отзыв
+      description: Что понравилось, что нет, сколько заняло подключение. Можно коротко.

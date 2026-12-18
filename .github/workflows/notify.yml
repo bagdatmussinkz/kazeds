@@ -1,0 +1,22 @@
+# New issues and comments → Telegram (KazEDS Council) via sign.mussin.kz.
+# No secrets: the Worker gets only the number and reads the issue from the public GitHub API itself.
+name: Notify KazEDS Council
+on:
+  issues:
+    types: [opened, reopened]
+  issue_comment:
+    types: [created]
+permissions: {}
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Ping sign.mussin.kz
+        env:
+          NUMBER: ${{ github.event.issue.number }}
+          COMMENT_ID: ${{ github.event.comment.id || 0 }}
+        run: |
+          jq -nc --argjson n "$NUMBER" --argjson c "$COMMENT_ID" '{number:$n, comment_id:$c}' |
+            curl -fsS --retry 3 --retry-all-errors -X POST https://sign.mussin.kz/relay/gh/notify \
+              -H 'Content-Type: application/json' --data-binary @-
